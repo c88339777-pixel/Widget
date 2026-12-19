@@ -1,1 +1,34 @@
-
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="12dp" android:background="@drawable/widget_bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="horizontal">
+        <ImageView android:layout_width="38dp" android:layout_height="38dp" android:src="@drawable/shield"
+            android:contentDescription="shield"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical" android:paddingStart="8dp">
+            <TextView android:id="@+id/title" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="AVENGERS • STUDY MISSION" android:textColor="#E5C66C" android:textStyle="bold" android:textSize="13sp"/>
+            <TextView android:id="@+id/day" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="روز اول • یکشنبه ۲۹ آذر" android:textColor="#FFFFFF" android:textSize="12sp"/>
+        </LinearLayout>
+        <TextView android:id="@+id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="۰/۲۷" android:textColor="#FFFFFF" android:textStyle="bold"/>
+    </LinearLayout>
+    <ProgressBar android:id="@+id/progress_bar" style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent" android:layout_height="8dp" android:layout_marginTop="8dp"
+        android:max="27" android:progress="0" android:progressTint="#D8B75D" android:progressBackgroundTint="#344963"/>
+    <TextView android:id="@+id/task1" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingTop="8dp" android:text="□ ریاضی — نیمه اول فصل" android:textColor="#FFFFFF" android:textSize="13sp"/>
+    <TextView android:id="@+id/task2" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingTop="5dp" android:text="□ فارسی — درس ۱" android:textColor="#FFFFFF" android:textSize="13sp"/>
+    <TextView android:id="@+id/task3" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingTop="5dp" android:text="□ دینی — درس ۱" android:textColor="#FFFFFF" android:textSize="13sp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:gravity="bottom|end" android:orientation="horizontal">
+        <TextView android:id="@+id/previous" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:padding="8dp" android:text="‹ قبلی" android:textColor="#D8B75D"/>
+        <TextView android:id="@+id/next" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:padding="8dp" android:text="بعدی ›" android:textColor="#D8B75D"/>
+    </LinearLayout>
+</LinearLayout>
